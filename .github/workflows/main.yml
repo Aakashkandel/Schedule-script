@@ -1,0 +1,12 @@
+name: Schedule_runner_scripts
+on: 
+    schedule:
+      - cron : "0 0 * * *"
+
+jobs:
+    run-scripts:
+      runs-on: ubuntu-latest
+
+      steps:
+        - name: schedule_runner
+          run: echo "Schedule has been execute"
